@@ -5,10 +5,10 @@
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boosta CSR Report 2026</title>
-<meta name="description" content="Благодійні ініціативи Boosta за 2026 рік: 4 617 221 грн на CSR-напрям, Ukrainian Victory Support, Charity Mykolay, Boosta × УЛІС та інші.">
+<meta name="description" content="Благодійні ініціативи Boosta за 2026 рік: 5 317 221 грн на CSR-напрям, Ukrainian Victory Support, Charity Mykolay, Boosta × УЛІС та інші.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Boosta CSR Report 2026">
-<meta property="og:description" content="Благодійні ініціативи Boosta за 2026 рік: 4 617 221 грн на CSR-напрям.">
+<meta property="og:description" content="Благодійні ініціативи Boosta за 2026 рік: 5 317 221 грн на CSR-напрям.">
 <meta property="og:image" content="https://boosta-csr-2026.netlify.app/preview-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="1200">
@@ -85,9 +85,9 @@ nav a:hover,nav a.on{color:var(--o)}
 <p class="lead" style="color:var(--ink)">Зібрали головні підсумки року в одному місці, гортайте та читайте про кожну ініціативу нижче:</p>
 <div class="total">
 <p>Всього за 2026 рік Boosta передала на <span style="white-space:nowrap">CSR-напрям</span></p>
-<b><span id="total" style="font:inherit">4 617 221</span><small>грн</small></b>
+<b><span id="total" style="font:inherit">5 317 221</span><small>грн</small></b>
 </div>
-<p class="lead" style="margin-top:16px;font-weight:600;color:var(--ink)">Це на 44% більше, ніж минулого року.</p>
+<p class="lead" style="margin-top:16px;font-weight:600;color:var(--ink)">Це на 66% більше, ніж минулого року.</p>
 </div>
 <div class="kpis"><div class="w"><div class="kg">
 <div><b class="num">9</b><span>ініціатив за рік</span></div>
@@ -115,7 +115,7 @@ nav a:hover,nav a.on{color:var(--o)}
 </style>
 <section id="directions"><div class="w reveal">
 <h2>Основні напрями допомоги:</h2>
-<p class="lead" style="max-width:none">Більше половини — на спорт і підтримку дітей, майже третина — на потреби військових.</p>
+<p class="lead" style="max-width:none">Майже половина — на спорт і підтримку дітей, ще чверть — на потреби військових.</p>
 <p class="lead" style="max-width:none;font-size:16px;margin-top:8px">Натисніть на будь-яку частину графіка, щоб побачити, які ініціативи входять.</p>
 <div class="split" id="split" role="group" aria-label="Розподіл за напрямами"></div>
 <div class="dlist" id="dlist"></div>
@@ -339,8 +339,8 @@ a.row:hover .nm{color:var(--o)}
 <div class="g">
 <figure class="pph" style="margin:0;overflow:hidden"><img src="img/punk.jpg" alt="Ярослав Баклан анонсує збір на Punk Grant для студентів" loading="lazy" width="1488" height="992" style="width:100%;height:auto;display:block"></figure>
 <div><h2 style="margin-bottom:16px">Boosta Punk Grant</h2><p class="lead">Замість вішлиста на свій день народження Ярослав Баклан, кофаундер та керуючий партнер Boosta, щороку відкриває збір для студентів своєї альма-матер — КПІ. Цього року він провів лотерею з власними фотороботами і доклав кошти від себе.</p>
-<p class="sum">Так вдалося зібрати <span class="o">140 000 грн</span>.</p>
-<p class="lead">Ці кошти підуть на додаткові стипендії: цілий рік шестеро найкращих студентів щомісяця отримують по 10 000 грн.</p></div>
+<p class="sum">Так вдалося зібрати <span class="o">840 000 грн</span>.</p>
+<p class="lead">Завдяки цим коштам шестеро найкращих студентів отримуватимуть додаткову стипендію впродовж усього року.</p></div>
 </div>
 </div>
 
@@ -368,13 +368,13 @@ footer p+p{margin-top:18px;font-weight:700}
 <script>
 {
 const f=n=>Math.round(n).toLocaleString('uk-UA').replace(/,/g,' ');
-const total=4617221;
+const total=5317221;
 const dirs=[
  {n:'Спорт і підтримка дітей',v:2403000,c:'#fd5732',p:'Boosta × УЛІС',href:'#ulis'},
  {n:'Мілітарі',v:1442402,c:'#44705a',p:'Ukrainian Victory Support, Boost360° SEO Edition 2.0, Boosta Fest: Sound of Synergy, біговий марафон, Boosta Coins',href:'#uvs'},
  {n:'Медицина',v:450000,c:'#b6dffb',p:'Boosta Charity Mykolay',href:'#mykolay'},
  {n:'Гуманітарна',v:181820,c:'#d693ff',p:'Boosta Charity Station',href:'#station'},
- {n:'Освіта',v:140000,c:'#f85bae',p:'Boosta Punk Grant',href:'#punk'}];
+ {n:'Освіта',v:840000,c:'#f85bae',p:'Boosta Punk Grant',href:'#punk'}];
 const split=document.getElementById('split'),dl=document.getElementById('dlist'),di=document.getElementById('dinfo');
 const pc=v=>Math.round(v/total*100)+'%';
 split.innerHTML=dirs.map((d,i)=>`<button style="--c:${d.c};flex:${d.v}" data-i="${i}" aria-label="${d.n}: ${pc(d.v)}"></button>`).join('');
@@ -385,10 +385,10 @@ const pick=i=>{split.classList.add('pick');document.querySelectorAll('#split but
 const inits=[
  {n:'Boosta × УЛІС',s:'Спорт і підтримка дітей',v:2403000,t:'out',h:'#ulis'},
  {n:'Ukrainian Victory Support',s:'95 колег · 253 запити',v:1210430,t:'in',h:'#uvs'},
+ {n:'Boosta Punk Grant',s:'Стипендії студентам КПІ',v:840000,t:'out',h:'#punk'},
  {n:'Boosta Charity Mykolay',s:'Дитяче відділення Центру кардіології та кардіохірургії',v:450000,t:'in',h:'#mykolay'},
  {n:'Boosta Charity Station',s:'«Залізна родина»',v:181820,t:'in',h:'#station'},
  {n:'Boost360° SEO Edition 2.0',s:'Фонд KOLO',v:148867,t:'out',h:'#boost360'},
- {n:'Boosta Punk Grant',s:'Стипендії студентам КПІ',v:140000,t:'out',h:'#punk'},
  {n:'Boosta Fest: Sound of Synergy',s:'Збір DOU для Хартії',v:51250,t:'in',h:'#fest'},
  {n:'Біговий марафон',s:'NOVUS Десятка Незламності',v:21397,t:'in',h:'#run'},
  {n:'Boosta Coins',s:'Донати коїнами',v:10458,t:'in',h:'#coins'}];
